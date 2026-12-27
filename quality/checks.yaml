@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "checks": {
+    "site-source": [
+      {
+        "id": "site-source",
+        "argv": [
+          "/usr/local/bin/python3",
+          "-I",
+          "-B",
+          "/opt/source_check.py",
+          "index.html",
+          "contacts.html",
+          "about.html"
+        ],
+        "min_tests": 3,
+        "timeout": 60
+      }
+    ],
+    "site-functional": [
+      {
+        "id": "site-project-static",
+        "argv": [
+          "/usr/local/bin/python3",
+          "-I",
+          "-B",
+          "/source/quality/site_checks.py",
+          "static"
+        ],
+        "min_tests": 4,
+        "timeout": 60
+      },
+      {
+        "id": "site-project-browser",
+        "argv": [
+          "/usr/local/bin/python3",
+          "-I",
+          "-B",
+          "/source/quality/site_checks.py",
+          "browser"
+        ],
+        "min_tests": 6,
+        "timeout": 180
+      }
+    ]
+  }
+}
