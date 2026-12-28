@@ -31,16 +31,34 @@
         "timeout": 60
       },
       {
-        "id": "site-project-browser",
+        "id": "site-project-browser-1280",
         "argv": [
           "/usr/local/bin/python3",
           "-I",
           "-B",
           "/source/quality/site_checks.py",
-          "browser"
+          "browser",
+          "--width",
+          "1280"
         ],
-        "min_tests": 6,
-        "timeout": 180
+        "min_tests": 3,
+        "timeout": 120,
+        "detailed_report": true
+      },
+      {
+        "id": "site-project-browser-390",
+        "argv": [
+          "/usr/local/bin/python3",
+          "-I",
+          "-B",
+          "/source/quality/site_checks.py",
+          "browser",
+          "--width",
+          "390"
+        ],
+        "min_tests": 3,
+        "timeout": 120,
+        "detailed_report": true
       }
     ]
   }
